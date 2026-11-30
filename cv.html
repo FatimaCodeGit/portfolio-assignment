@@ -1,0 +1,312 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional CV</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #eef2f7;
+            color: #263247;
+            line-height: 1.6;
+            padding: 30px 15px;
+        }
+
+        .cv {
+            max-width: 850px;
+            margin: auto;
+            background: white;
+            padding: 45px;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+        }
+
+        .header {
+            border-bottom: 3px solid #2445a2;
+            padding-bottom: 20px;
+            margin-bottom: 25px;
+        }
+
+        h1 {
+            color: #183153;
+            font-size: 30px;
+            margin-bottom: 5px;
+        }
+
+        .headline {
+            color: #2445a2;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        .contact {
+            margin-top: 12px;
+            font-size: 13px;
+            color: #586579;
+        }
+
+        h2 {
+            color: #2445a2;
+            font-size: 18px;
+            margin-top: 25px;
+            margin-bottom: 10px;
+            padding-bottom: 5px;
+            border-bottom: 1px solid #dce3ef;
+        }
+
+        h3 {
+            font-size: 15px;
+            color: #183153;
+            margin-bottom: 5px;
+        }
+
+        p, li {
+            font-size: 14px;
+        }
+
+        .project {
+            margin-bottom: 15px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        .muted {
+            color: #586579;
+        }
+
+        .print-btn {
+            display: block;
+            width: fit-content;
+            margin: 20px auto;
+            padding: 12px 25px;
+            background: #2445a2;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        .print-btn:hover {
+            background: #142c67;
+        }
+
+        a {
+            color: #2445a2;
+            text-decoration: none;
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+
+            .cv {
+                box-shadow: none;
+                padding: 20px;
+            }
+
+            .print-btn {
+                display: none;
+            }
+
+            a {
+                color: #263247;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .cv {
+                padding: 25px;
+            }
+
+            h1 {
+                font-size: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <button class="print-btn" onclick="window.print()">
+        Download / Print CV
+    </button>
+
+    <main class="cv">
+
+        <!-- HEADER -->
+        <header class="header">
+
+            <h1>FATIMA</h1>
+
+            <p class="headline">
+                IT Student | Aspiring Backend & Software Developer
+            </p>
+
+            <div class="contact">
+                [9ainsfatima@gmail.com] | [HYDERABAD, PAKISTAN]
+            </div>
+
+        </header>
+
+        <!-- PROFILE -->
+        <section>
+            <h2>Professional Profile</h2>
+
+            <p>
+                Information Technology student building practical skills
+                in JavaScript, backend development, web technologies,
+                databases, and cloud computing fundamentals. Interested
+                in developing useful applications, learning through
+                hands-on projects, and improving problem-solving and
+                software development skills.
+            </p>
+        </section>
+
+        <!-- SKILLS -->
+        <section>
+            <h2>Technical Skills</h2>
+
+            <p>
+                <strong>Programming Languages:</strong>
+                JavaScript, C++ (practice)
+            </p>
+
+            <p>
+                <strong>Backend Development:</strong>
+                Node.js, Express.js, REST API fundamentals,
+                Socket.IO fundamentals
+            </p>
+
+            <p>
+                <strong>Databases:</strong>
+                MongoDB, Mongoose fundamentals
+            </p>
+
+            <p>
+                <strong>Frontend:</strong>
+                HTML, CSS, JavaScript DOM fundamentals
+            </p>
+
+            <p>
+                <strong>Tools:</strong>
+                Git, GitHub, VS Code
+            </p>
+
+            <p>
+                <strong>Cloud & Operating Systems:</strong>
+                Cloud computing fundamentals, Windows,
+                Linux fundamentals
+            </p>
+        </section>
+
+        <!-- PROJECTS -->
+        <section>
+            <h2>Projects</h2>
+
+            <div class="project">
+
+                <h3>WEATHER APP</h3>
+
+                <p class="muted">React.js
+                </p>
+
+            </div>
+
+            <div class="project">
+
+                <h3>FOOD APP</h3>
+
+                <p class="muted">
+                    HTML | CSS | JavaScript | Node.js | Express.js | Next.js
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- EDUCATION -->
+        <section>
+            <h2>Education</h2>
+
+            <h3>IT</h3>
+
+            <p>
+                Sindh University
+            </p>
+
+            <p>
+                Information Technology
+            </p>
+
+            <p class="muted">
+                2K24 - 2K28
+            </p>
+
+            <p>
+                Relevant Coursework:
+                Programming, Databases, Cloud Computing
+            </p>
+
+        </section>
+
+        <!-- EXPERIENCE -->
+        <section>
+            <h2>Academic & Practical Experience</h2>
+
+            <p>
+                Gained practical learning experience through academic
+                coursework, programming practice, laboratory work,
+                and personal projects. Applying technical concepts
+                through application development, debugging,
+                database learning, version control, and cloud
+                computing exercises.
+            </p>
+
+        </section>
+
+        <!-- COURSES -->
+        
+
+        <!-- CAREER GOAL -->
+        <section>
+            <h2>Career Objective</h2>
+
+            <p>
+                Seeking opportunities to grow as a software or backend
+                developer, contribute to practical projects, and
+                strengthen technical knowledge through continuous
+                learning and collaboration.
+            </p>
+
+        </section>
+
+        <!-- PROFILES -->
+        <section>
+            <h2>Professional Profiles</h2>
+
+            <p>
+                GitHub:
+                <a href="https://github.com/bismaKodes">
+                    https://github.com/bismaKodes
+                </a>
+            </p>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
